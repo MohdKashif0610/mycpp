@@ -49,16 +49,57 @@ int main(){
 //     return 0;
 // }
 
-    int a,b,sum=0;
-    cin>>a;
-    while(a>0)
+    // int a,b,sum=0;
+    // cin>>a;
+    // while(a>0)
+    // {
+    //     b= a%10;
+    //     sum= sum+b;
+    //     a=a/10;
+    // }
+    // cout<<sum;
+    // return 0;
+
+    // int x,y;
+    // for(x=1;x<=4;x++)
+    // {
+    //     for(y=1;y<=x;y++)
+    //     {
+    //         cout<<y<<" ";
+    //     }
+    //     cout<<"\n";
+    // }
+
+    int M;
+    cin>>M;
+    if(90<M && M<=100)
     {
-        b= a%10;
-        sum= sum+b;
-        a=a/10;
+        cout<<"A+";
     }
-    cout<<sum;
-    return 0;
+    else if(80<M && M<=90)
+    {
+        cout<<"A";
+    }
+    else if(70<M && M<=80)
+    {
+        cout<<"B+";
+    }
+    else if(60<M && M<=70)
+    {
+        cout<<"B";
+    }
+    else if(50<M && M<=60)
+    {
+        cout<<"C";
+    }
+    else if (M<=50)
+    {
+        cout<<"F";
+    }
+    else
+    {
+        cout<<"invalid marks";
+    }
 
     
 }
