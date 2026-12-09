@@ -132,17 +132,34 @@ int main(){
     // cout<<max<<","<<min<<","<<count<<","<<(avg);
 
 
-    int A[8],loc,x;
+    // int A[8],loc,x;
+    // for(x=0;x<8;x++)
+    // {
+    //     cin>>A[x];
+    // }
+    // cin>>loc;
+    // for(x=loc;x<8;x++)
+    // {
+    //     A[x-1]=A[x];
+    // }
+    // for(x=0;x<7;x++)
+    // {
+    //     cout<<A[x]<<" ";
+    // }
+
+    int A[8],loc,x,val;
     for(x=0;x<8;x++)
     {
         cin>>A[x];
     }
     cin>>loc;
-    for(x=loc;x<8;x++)
+    cin>>val;
+    for(x=6;x>=loc-1;x--)
     {
-        A[x-1]=A[x];
+        A[x+1]=A[x];
     }
-    for(x=0;x<7;x++)
+    A[loc-1]=val;
+    for(x=0;x<8;x++)
     {
         cout<<A[x]<<" ";
     }
