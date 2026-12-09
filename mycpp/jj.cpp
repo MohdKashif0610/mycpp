@@ -70,36 +70,50 @@ int main(){
     //     cout<<"\n";
     // }
 
-    int M;
-    cin>>M;
-    if(90<M && M<=100)
+    // int M;
+    // cin>>M;
+    // if(90<M && M<=100)
+    // {
+    //     cout<<"A+";
+    // }
+    // else if(80<M && M<=90)
+    // {
+    //     cout<<"A";
+    // }
+    // else if(70<M && M<=80)
+    // {
+    //     cout<<"B+";
+    // }
+    // else if(60<M && M<=70)
+    // {
+    //     cout<<"B";
+    // }
+    // else if(50<M && M<=60)
+    // {
+    //     cout<<"C";
+    // }
+    // else if (M<=50)
+    // {
+    //     cout<<"F";
+    // }
+    // else
+    // {
+    //     cout<<"invalid marks";
+    // }
+
+    int n,x;
+    cin>>n;
+    for(x=2;x<=n/2;x++)
     {
-        cout<<"A+";
+        if(n%x==0)
+        {
+            cout<<"Not Prime";
+            break;
+        }
     }
-    else if(80<M && M<=90)
+    if(x>n/2)
     {
-        cout<<"A";
-    }
-    else if(70<M && M<=80)
-    {
-        cout<<"B+";
-    }
-    else if(60<M && M<=70)
-    {
-        cout<<"B";
-    }
-    else if(50<M && M<=60)
-    {
-        cout<<"C";
-    }
-    else if (M<=50)
-    {
-        cout<<"F";
-    }
-    else
-    {
-        cout<<"invalid marks";
+        cout<<"Prime";
     }
 
-    
 }
