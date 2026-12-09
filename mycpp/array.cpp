@@ -132,5 +132,22 @@ int main(){
     // cout<<max<<","<<min<<","<<count<<","<<(avg);
 
 
-    
+    int A[8],loc,x;
+    for(x=0;x<8;x++)
+    {
+        cin>>A[x];
+    }
+    cin>>loc;
+    for(x=loc;x<8;x++)
+    {
+        A[x-1]=A[x];
+    }
+    for(x=0;x<7;x++)
+    {
+        cout<<A[x]<<" ";
+    }
+
+
+
+
 }
