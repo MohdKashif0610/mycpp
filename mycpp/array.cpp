@@ -187,41 +187,66 @@ int main(){
     //     cout<<A[x]<<" ";
     // }            
     
-    int A[3][4],x,y,min,max,sum=0,avg;
-    for(x=0;x<3;x++)
+    // int A[3][4],x,y,min,max,sum=0,avg;
+    // for(x=0;x<3;x++)
+    // {
+    //     for(y=0;y<4;y++)
+    //     {
+    //         cin>>A[x][y];
+    //     }
+    // }
+    // for(x=0;x<3;x++)
+    // {
+    //     for(y=0;y<4;y++)
+    //     {
+    //         cout<<A[x][y]<<" ";
+    //     }
+    //     cout<<endl;
+    // }
+    // max=INT_MIN;
+    // min=INT_MAX;
+    // for(x=0;x<3;x++)
+    // {
+    //     for(y=0;y<4;y++)
+    //     {
+    //         if(A[x][y]>max)
+    //         {
+    //             max=A[x][y];
+    //         }
+    //         if(A[x][y]<min)
+    //         {
+    //             min=A[x][y];
+    //         }
+    //     }
+    //     sum=sum+A[x][y];
+    // }
+    // avg=sum/12;
+    // cout<<max<<","<<min<<","<<avg;
+
+    int A[3][3],sum=0,i,j;
+    for(i=0;i<3;i++)
     {
-        for(y=0;y<4;y++)
+        for(j=0;j<3;j++)
         {
-            cin>>A[x][y];
+            cin>>A[i][j];
         }
     }
-    for(x=0;x<3;x++)
+    for(i=0;i<3;i++)
     {
-        for(y=0;y<4;y++)
+        for(j=0;j<3;j++)
         {
-            cout<<A[x][y]<<" ";
+            if(A[i]==A[j])
+            {
+                sum=sum+A[i][j];
+            }
+            if(i+j==2)
+            {
+                sum=sum+A[i][j];
+            }
         }
         cout<<endl;
     }
-    max=INT_MIN;
-    min=INT_MAX;
-    for(x=0;x<3;x++)
-    {
-        for(y=0;y<4;y++)
-        {
-            if(A[x][y]>max)
-            {
-                max=A[x][y];
-            }
-            if(A[x][y]<min)
-            {
-                min=A[x][y];
-            }
-        }
-        sum=sum+A[x][y];
-    }
-    avg=sum/12;
-    cout<<max<<","<<min<<","<<avg;
+    cout<<sum;
 
 
 
