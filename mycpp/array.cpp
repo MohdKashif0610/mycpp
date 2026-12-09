@@ -147,23 +147,44 @@ int main(){
     //     cout<<A[x]<<" ";
     // }
 
-    int A[8],loc,x,val;
+    // int A[8],loc,x,val;
+    // for(x=0;x<8;x++)
+    // {
+    //     cin>>A[x];
+    // }
+    // cin>>loc;
+    // cin>>val;
+    // for(x=6;x>=loc-1;x--)
+    // {
+    //     A[x+1]=A[x];
+    // }
+    // A[loc-1]=val;
+    // for(x=0;x<8;x++)
+    // {
+    //     cout<<A[x]<<" ";
+    // }
+
+    int A[8],x,y,t;
     for(x=0;x<8;x++)
     {
         cin>>A[x];
     }
-    cin>>loc;
-    cin>>val;
-    for(x=6;x>=loc-1;x--)
+    for(x=0;x<7;x++)
     {
-        A[x+1]=A[x];
+        for(y=0;y<7-x;y++)
+        {
+            if(A[y]>A[y+1])
+            {
+                t=A[y];
+                A[y]=A[y+1];
+                A[y+1]=t;
+            }
+        }
     }
-    A[loc-1]=val;
     for(x=0;x<8;x++)
     {
         cout<<A[x]<<" ";
-    }
-
+    }               
 
 
 
