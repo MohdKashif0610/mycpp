@@ -1,4 +1,5 @@
 #include<iostream>
+#include<climits>
 using namespace std;
 
 int main(){
@@ -164,27 +165,63 @@ int main(){
     //     cout<<A[x]<<" ";
     // }
 
-    int A[8],x,y,t;
-    for(x=0;x<8;x++)
+    // int A[8],x,y,t;
+    // for(x=0;x<8;x++)
+    // {
+    //     cin>>A[x];
+    // }
+    // for(x=0;x<7;x++)
+    // {
+    //     for(y=0;y<7-x;y++)
+    //     {
+    //         if(A[y]>A[y+1])
+    //         {
+    //             t=A[y];
+    //             A[y]=A[y+1];
+    //             A[y+1]=t;
+    //         }
+    //     }
+    // }
+    // for(x=0;x<8;x++)
+    // {
+    //     cout<<A[x]<<" ";
+    // }            
+    
+    int A[3][4],x,y,min,max,sum=0,avg;
+    for(x=0;x<3;x++)
     {
-        cin>>A[x];
-    }
-    for(x=0;x<7;x++)
-    {
-        for(y=0;y<7-x;y++)
+        for(y=0;y<4;y++)
         {
-            if(A[y]>A[y+1])
-            {
-                t=A[y];
-                A[y]=A[y+1];
-                A[y+1]=t;
-            }
+            cin>>A[x][y];
         }
     }
-    for(x=0;x<8;x++)
+    for(x=0;x<3;x++)
     {
-        cout<<A[x]<<" ";
-    }               
+        for(y=0;y<4;y++)
+        {
+            cout<<A[x][y]<<" ";
+        }
+        cout<<endl;
+    }
+    max=INT_MIN;
+    min=INT_MAX;
+    for(x=0;x<3;x++)
+    {
+        for(y=0;y<4;y++)
+        {
+            if(A[x][y]>max)
+            {
+                max=A[x][y];
+            }
+            if(A[x][y]<min)
+            {
+                min=A[x][y];
+            }
+        }
+        sum=sum+A[x][y];
+    }
+    avg=sum/12;
+    cout<<max<<","<<min<<","<<avg;
 
 
 
