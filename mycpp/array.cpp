@@ -248,41 +248,43 @@ int main(){
     // }
     // cout<<sum;
 
-    int A[3][3],B[3][3],C[3][3],x,y,z,i,j;
-    for(x=0;x<3;x++)
-    {
-        for(y=0;y<3;y++)
-        {
-            cin>>A[x][y];
-        }
-    }
-    for(i=0;i<3;i++)
-    {
-        for(j=0;j<3;j++)
-        {
-            cin>>B[i][j];
-        }
-    }
-    for(i=0;i<3;i++)
-    {
-        for(j=0;j<3;j++)
-        {
-            C[i][j]=0;
-            for(z=0;z<3;z++)
-            {
-                C[i][j]=C[i][j]+A[i][z]*B[z][j];
-            }
-        }
-    }
-    for(i=0;i<3;i++)
-    {
-        for(j=0;j<3;j++)
-        {
-            cout<<C[i][j]<<" ";
-        }
-        cout<<endl;
-    }
-    return 0;
+    // int A[3][3],B[3][3],C[3][3],z,i,j;
+    // for(i=0;i<3;i++)
+    // {
+    //     for(j=0;j<3;j++)
+    //     {
+    //         cin>>A[i][j];
+    //     }
+    // }
+    // for(i=0;i<3;i++)
+    // {
+    //     for(j=0;j<3;j++)
+    //     {
+    //         cin>>B[i][j];
+    //     }
+    // }
+    // for(i=0;i<3;i++)
+    // {
+    //     for(j=0;j<3;j++)
+    //     {
+    //         C[i][j]=0;
+    //         for(z=0;z<3;z++)
+    //         {
+    //             C[i][j]=C[i][j]+A[i][z]*B[z][j];
+    //         }
+    //     }
+    // }
+    // for(i=0;i<3;i++)
+    // {
+    //     for(j=0;j<3;j++)
+    //     {
+    //         cout<<C[i][j]<<" ";
+    //     }
+    //     cout<<endl;
+    // }
+    // return 0;
+
+    int A[3][3],B[3][3],C[3][3],i,j,k;
 
 
 
