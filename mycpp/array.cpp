@@ -223,30 +223,67 @@ int main(){
     // avg=sum/12;
     // cout<<max<<","<<min<<","<<avg;
 
-    int A[3][3],sum=0,i,j;
-    for(i=0;i<3;i++)
+    // int A[3][3],sum=0,i,j;
+    // for(i=0;i<3;i++)
+    // {
+    //     for(j=0;j<3;j++)
+    //     {
+    //         cin>>A[i][j];
+    //     }
+    // }
+    // for(i=0;i<3;i++)
+    // {
+    //     for(j=0;j<3;j++)
+    //     {
+    //         if(A[i]==A[j])
+    //         {
+    //             sum=sum+A[i][j];
+    //         }
+    //         if(i+j==2)
+    //         {
+    //             sum=sum+A[i][j];
+    //         }
+    //     }
+    //     cout<<endl;
+    // }
+    // cout<<sum;
+
+    int A[3][3],B[3][3],C[3][3],x,y,z,i,j;
+    for(x=0;x<3;x++)
     {
-        for(j=0;j<3;j++)
+        for(y=0;y<3;y++)
         {
-            cin>>A[i][j];
+            cin>>A[x][y];
         }
     }
     for(i=0;i<3;i++)
     {
         for(j=0;j<3;j++)
         {
-            if(A[i]==A[j])
+            cin>>B[i][j];
+        }
+    }
+    for(i=0;i<3;i++)
+    {
+        for(j=0;j<3;j++)
+        {
+            C[i][j]=0;
+            for(z=0;z<3;z++)
             {
-                sum=sum+A[i][j];
+                C[i][j]=C[i][j]+A[i][z]*B[z][j];
             }
-            if(i+j==2)
-            {
-                sum=sum+A[i][j];
-            }
+        }
+    }
+    for(i=0;i<3;i++)
+    {
+        for(j=0;j<3;j++)
+        {
+            cout<<C[i][j]<<" ";
         }
         cout<<endl;
     }
-    cout<<sum;
+    return 0;
+
 
 
 
