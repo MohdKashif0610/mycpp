@@ -360,37 +360,63 @@ int main(){
     //     }
     // }
 
-    int r1,c1,s1=0,s2=0;
+    // int r1,c1,s1=0,s2=0;
+    // cin>>r1>>c1;
+    // if(r1!=c1)
+    // {
+    //     cout<<"Invalid input";
+    // }
+    // else
+    // {
+    //     int A[r1][c1],i,j;
+    //     for(i=0;i<r1;i++)
+    //     {
+    //         for(j=0;j<c1;j++)
+    //         {
+    //             cin>>A[i][j];
+    //         }
+    //     }
+    //     for(i=0;i<r1;i++)
+    //     {
+    //         for(j=0;j<c1;j++)
+    //         {
+    //             if(i==j)
+    //             {
+    //                 s1=s1+A[i][j];
+    //             }
+    //             if(i+j==r1-1)
+    //             {
+    //                 s2=s2+A[i][j];
+    //             }
+    //         }
+    //     }
+    //     cout<<s1<<","<<s2;
+    // }
+
+    int r1,c1;
     cin>>r1>>c1;
-    if(r1!=c1)
+    int A[r1][c1],B[c1][r1],i,j;
+    for(i=0;i<r1;i++)
     {
-        cout<<"Invalid input";
+        for(j=0;j<c1;j++)
+        {
+            cin>>A[i][j];
+        }
     }
-    else
+    for(i=0;i<r1;i++)
     {
-        int A[r1][c1],i,j;
-        for(i=0;i<r1;i++)
+        for(j=0;j<c1;j++)
         {
-            for(j=0;j<c1;j++)
-            {
-                cin>>A[i][j];
-            }
+            B[j][i]=A[i][j];
         }
-        for(i=0;i<r1;i++)
+    }
+    for(i=0;i<c1;i++)
+    {
+        for(j=0;j<r1;j++)
         {
-            for(j=0;j<c1;j++)
-            {
-                if(i==j)
-                {
-                    s1=s1+A[i][j];
-                }
-                if(i+j==r1-1)
-                {
-                    s2=s2+A[i][j];
-                }
-            }
+            cout<<B[i][j]<<" ";
         }
-        cout<<s1<<","<<s2;
+        cout<<endl;
     }
 
 
