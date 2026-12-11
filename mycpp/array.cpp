@@ -316,15 +316,59 @@ int main(){
     //     cout<<endl;
     // }
 
-    int r1,c1,r2,c2;
-    cin>>r1>>c1>>r2>>c2;
-    if(r1!=r2 || c1!=c2)
+    // int r1,c1,r2,c2;
+    // cin>>r1>>c1>>r2>>c2;
+    // if(r1!=r2 || c1!=c2)
+    // {
+    //     cout<<"Invalid input";
+    // }
+    // else
+    // {
+    //     int A[r1][c1],B[r2][c2],C[r1][c2],i,j,k;
+    //     for(i=0;i<r1;i++)
+    //     {
+    //         for(j=0;j<c1;j++)
+    //         {
+    //             cin>>A[i][j];
+    //         }
+    //     }
+    //     for(i=0;i<r2;i++)
+    //     {
+    //         for(j=0;j<c2;j++)
+    //         {
+    //             cin>>B[i][j];
+    //         }
+    //     }
+    //     for(i=0;i<r1;i++)
+    //     {
+    //         for(j=0;j<c2;j++)
+    //         {
+    //             C[i][j]=0;
+    //             for(k=0;k<c1;k++)
+    //             {
+    //                 C[i][j]=C[i][j]+A[i][k]*B[k][j];
+    //             }
+    //         }
+    //     }
+    //     for(i=0;i<r1;i++)
+    //     {
+    //         for(j=0;j<c2;j++)
+    //         {
+    //             cout<<C[i][j]<<" ";
+    //         }
+    //         cout<<endl;
+    //     }
+    // }
+
+    int r1,c1,s1=0,s2=0;
+    cin>>r1>>c1;
+    if(r1!=c1)
     {
         cout<<"Invalid input";
     }
     else
     {
-        int A[r1][c1],B[r2][c2],C[r1][c2],i,j,k;
+        int A[r1][c1],i,j;
         for(i=0;i<r1;i++)
         {
             for(j=0;j<c1;j++)
@@ -332,32 +376,21 @@ int main(){
                 cin>>A[i][j];
             }
         }
-        for(i=0;i<r2;i++)
-        {
-            for(j=0;j<c2;j++)
-            {
-                cin>>B[i][j];
-            }
-        }
         for(i=0;i<r1;i++)
         {
-            for(j=0;j<c2;j++)
+            for(j=0;j<c1;j++)
             {
-                C[i][j]=0;
-                for(k=0;k<c1;k++)
+                if(i==j)
                 {
-                    C[i][j]=C[i][j]+A[i][k]*B[k][j];
+                    s1=s1+A[i][j];
+                }
+                if(i+j==r1-1)
+                {
+                    s2=s2+A[i][j];
                 }
             }
         }
-        for(i=0;i<r1;i++)
-        {
-            for(j=0;j<c2;j++)
-            {
-                cout<<C[i][j]<<" ";
-            }
-            cout<<endl;
-        }
+        cout<<s1<<","<<s2;
     }
 
 
