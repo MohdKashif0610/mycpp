@@ -315,7 +315,7 @@ int main(){
         }
         cout<<endl;
     }
-    
+
 
 
 
