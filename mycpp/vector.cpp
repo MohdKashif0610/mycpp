@@ -7,7 +7,9 @@ int main(){
     // a.insert(a.begin()+5,27);
     // a.pop_back();
     // a.erase(find (a.begin(),a.end(),52));
-    sort(a.begin(),a.end());
+    // sort(a.begin(),a.end());
+    int largest=*max_element(a.begin(),a.end());
+    cout<<largest<<endl;
     int c =a.size();
     for (int x=0;x<=c-1;x++)
     {
