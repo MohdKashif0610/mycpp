@@ -6,6 +6,7 @@ int main(){
     a.push_back(12);
     a.insert(a.begin()+5,27);
     a.pop_back();
+    a.erase(find (a.begin(),a.end(),52));
     int c =a.size();
     for (int x=0;x<=c-1;x++)
     {
