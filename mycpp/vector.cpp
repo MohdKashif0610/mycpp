@@ -4,6 +4,7 @@ using namespace std;
 int main(){
     vector<int>a={15,14,98,6,5,83,58,4,52,6,2,32,12};
     a.push_back(12);
+    a.insert(a.begin(),27);
     int c =a.size();
     for (int x=0;x<=c-1;x++)
     {
