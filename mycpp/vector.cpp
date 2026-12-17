@@ -8,8 +8,10 @@ int main(){
     // a.pop_back();
     // a.erase(find (a.begin(),a.end(),52));
     // sort(a.begin(),a.end());
-    int largest=*max_element(a.begin(),a.end());
-    cout<<largest<<endl;
+    // int largest=*max_element(a.begin(),a.end());
+    // cout<<largest<<endl;
+    int smallest = *min_element(a.begin(),a.end());
+    cout<<smallest<<endl;
     int c =a.size();
     for (int x=0;x<=c-1;x++)
     {
