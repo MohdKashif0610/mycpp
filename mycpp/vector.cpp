@@ -14,8 +14,7 @@ int main(){
     // int smallest = *min_element(a.begin(),a.end());
     // cout<<smallest<<endl;
     // int c=a.size();
-    int c=count(a.begin(),a.end(),98
-);
+    int c=count(a.begin(),a.end(),98);
     cout<<c;
     // for (int x=0;x<=c-1;x++)
     // {
