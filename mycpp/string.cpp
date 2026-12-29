@@ -27,5 +27,10 @@ int main(){
     string str6="hello world";
     str6.replace(6,5,"INDIA");
     cout<<str6<<endl;
+    // Append ()function
+    string str7="hello";
+    string str8="hello";
+    string k=str7.append(str8);
+    cout<<k<<endl;
     return 0;
 }
