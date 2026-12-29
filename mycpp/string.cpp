@@ -32,5 +32,25 @@ int main(){
     string str8="hello";
     string k=str7.append(str8);
     cout<<k<<endl;
+
+
+    // input aaBDdc 
+    // output AAbdDC
+
+    string str0;
+    cin>>str0;
+    for(int i=0;i<str0.length();i++)
+    {
+        if(((int)str0[i])>=65 && ((int)str0[i])<=90)
+        {
+            str0[i]=tolower(str0[i]);
+        }
+        else
+        {
+            str0[i]=toupper(str0[i]);
+        }
+    }
+    cout<<str0;
+    
     return 0;
 }
