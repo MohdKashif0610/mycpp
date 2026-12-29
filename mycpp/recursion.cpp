@@ -16,6 +16,7 @@ int main(){
 //     return 1;
 //     else
 //     return(x*fact(x-1));
+// }
 
     int n,i;
     cin>>n;
