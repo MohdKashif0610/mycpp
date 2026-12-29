@@ -19,5 +19,9 @@ int main(){
     string str4="bananana";
     int i =count(str4.begin(),str4.end(),'a');
     cout<<i<<endl;
+    // erase () function
+    string str5="hello world";
+    str5.erase(7,3);
+    cout<<str5<<endl;
     return 0;
 }
