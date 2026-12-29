@@ -23,5 +23,9 @@ int main(){
     string str5="hello world";
     str5.erase(7,3);
     cout<<str5<<endl;
+    // replace function
+    string str6="hello world";
+    str6.replace(6,5,"INDIA");
+    cout<<str6<<endl;
     return 0;
 }
