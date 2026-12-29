@@ -2,6 +2,7 @@
 using namespace std;
 
 int fib(int);
+int sum_of_digit(int);
 // int fact(int);
 int main(){
 //     int n,i;
@@ -19,7 +20,11 @@ int main(){
     int n,i;
     cin>>n;
     i=fib(n);
-    cout<<i;
+    cout<<i<<endl;
+    int y,z;
+    cin>>y;
+    z=sum_of_digit(y);
+    cout<<z;
 }
 int fib (int x)
 {
@@ -29,4 +34,11 @@ int fib (int x)
     return 1;
     else
     return(fib(x-1)+fib(x-2));
+}
+int sum_of_digit(int s)
+{
+    if (s==0)
+    return 0;
+    else
+    return(s%10+sum_of_digit(s/10));
 }
